@@ -1,0 +1,6 @@
+*args and **kwargs in Python
+
+1. *args allow to pass any number of positionl arguments to a function
+3. *args collect multiple positionl arguments into tuple 
+3. **kwargs allow to pass any number of keywords arguments(in the form of key and value)
+4. **kwargs collect arguments as dictionary

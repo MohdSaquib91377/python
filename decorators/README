@@ -1,0 +1,9 @@
+Decorators in Python
+
+1. A Decorators in python is function that add extra functionality to another function without modified it's original code
+3. It takes function as an arguments and return new function with enhance functionality
+3. Decorators are often used in scenario such as Logging,Authentication / permissions,Caching,Rate-limiting, Exception handling, Monitoring execution time,Input validation etc
+
+Bonus point
+1. functools.wraps is a decorator used inside a custom decorator to make wrapped function look like original one
+2. functools.wraps preserve original function name , docstring, annotation, metadata
